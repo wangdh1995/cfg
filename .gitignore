@@ -1,0 +1,23 @@
+__pycache__
+.vscode
+.DS_Store
+*.pdf
+.mypy_cache
+.idea
+testme/IMA CFG v0.0.tmp
+_tmp
+*.gv
+*.gv.pdf
+*.spec
+*.bat
+*.bak
+build
+dist
+log.txt
+*.log
+Files
+more_than_one.txt
+txt2file.py
+*.xml
+*.rar
+*.zip

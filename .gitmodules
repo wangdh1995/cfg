@@ -1,0 +1,6 @@
+[submodule "3rdparty/x3"]
+	path = 3rdparty/x3
+	url = git@github.com:CallmeNezha/x3.git
+[submodule "3rdparty/quixote"]
+	path = 3rdparty/quixote
+	url = git@github.com:CallmeNezha/quixote.git
